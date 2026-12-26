@@ -11,5 +11,5 @@ Peer               AS      InPkt     OutPkt    OutQ   Flaps Last Up/Dwn State|#A
   VPN-A.inet.0: 1/1/0 
   VPN-AB.inet.0: 2/2/0 
   VPN-B.inet.0: 1/1/0 
-10.0.0.2        65002         88         87       0       0       38:25 2/3/0              0/0/0
+10.0.0.2        65002         88         87       0       0       38:25 2/3/0
 10.0.0.3        65003         88         87       0       0 1d 2:03:04 4/5/0
